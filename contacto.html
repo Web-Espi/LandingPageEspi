@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#092f36">
+  <meta name="description" content="Solicita una cotización de mantenimiento, construcción o limpieza con Grupo ESPI. Envíanos tus datos por WhatsApp.">
+  <title>Contacto | Grupo ESPI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <a class="brand" href="index.html#inicio" aria-label="Grupo ESPI, inicio"><img src="logo-espi.png" alt="ESPI, Mantenimiento y Conservación de Condominios"></a>
+    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="index.html#inicio">Inicio</a>
+      <a href="empresa.html">Sobre Nosotros</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="clientes.html">Clientes</a>
+      <a class="nav-quote" href="contacto.html" aria-current="page">Solicitar cotización <span>↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero contact-page-hero">
+      <div class="hero-image"></div><div class="hero-shade"></div>
+      <div class="hero-content wrap">
+        <nav class="contact-breadcrumb" aria-label="Ruta de navegación"><a href="index.html">Inicio</a><span>→</span><span>Contacto</span></nav>
+        <div class="eyebrow light"><i></i> SOLICITAR COTIZACIÓN</div>
+        <h1>Hablemos de tu<br><em>instalación.</em></h1>
+        <p class="hero-lead">Tres áreas de servicio, una solución a la medida de tu inmueble. Cuéntanos qué necesitas y solicita una cotización por WhatsApp.</p>
+      </div>
+      <div class="hero-caption">GRUPO ESPI · MANTENIMIENTO · CONSTRUCCIÓN · LIMPIEZA</div>
+    </section>
+
+    <section class="contact-form-section section-pad">
+      <div class="wrap contact-form-layout">
+        <div class="contact-form-card">
+          <div class="contact-form-heading"><div><div class="eyebrow"><i></i> COTIZACIÓN A TU MEDIDA</div><h2>Cuéntanos de tu espacio.</h2></div><p><span>01 — 03</span><br>Selecciona una o varias áreas para comenzar.</p></div>
+          <form id="whatsapp-contact-form">
+            <div class="quote-service-grid" role="group" aria-label="Áreas de servicio">
+              <label class="quote-service-card"><input type="checkbox" name="servicios" value="Mantenimiento"><span class="service-index">01 / CUIDADO</span><strong>Mantenimiento</strong><small>Conservación y atención preventiva o correctiva para tu inmueble.</small><i aria-hidden="true">↗</i></label>
+              <label class="quote-service-card"><input type="checkbox" name="servicios" value="Construcción"><span class="service-index">02 / MEJORA</span><strong>Construcción</strong><small>Obra, adecuaciones y proyectos para transformar tus espacios.</small><i aria-hidden="true">↗</i></label>
+              <label class="quote-service-card"><input type="checkbox" name="servicios" value="Limpieza"><span class="service-index">03 / BIENESTAR</span><strong>Limpieza</strong><small>Soluciones institucionales y especializadas para cada operación.</small><i aria-hidden="true">↗</i></label>
+            </div>
+            <div class="quote-form-divider"><span>DATOS DE CONTACTO</span><i></i></div>
+            <div class="contact-fields-grid">
+              <label class="contact-field">Nombre completo <span>*</span><input type="text" name="nombre" autocomplete="name" placeholder="Tu nombre" required></label>
+              <label class="contact-field">Teléfono de WhatsApp <span>*</span><input type="tel" name="telefono" autocomplete="tel" inputmode="tel" placeholder="55 1234 5678" required></label>
+              <label class="contact-field">Empresa<input type="text" name="empresa" autocomplete="organization" placeholder="Nombre de tu empresa"></label>
+              <label class="contact-field">Correo electrónico<input type="email" name="correo" autocomplete="email" placeholder="nombre@tuempresa.com"></label>
+              <label class="contact-field">Ubicación de la instalación <span>*</span><input type="text" name="ubicacion" placeholder="Ciudad y estado" required></label>
+              <label class="contact-field">Tipo de inmueble <span>*</span><select name="tipo_instalacion" required><option value="">Selecciona una opción</option><option>Condominio o residencial</option><option>Oficina o corporativo</option><option>Centro comercial o tienda</option><option>Instalación industrial</option><option>CEDIS o centro logístico</option><option>Hospital, escuela u hotel</option><option>Otro tipo de inmueble</option></select></label>
+              <label class="contact-field field-wide">Describe lo que necesitas <span>*</span><textarea name="detalle" rows="4" maxlength="1200" placeholder="Cuéntanos sobre el espacio, el servicio y cualquier detalle útil para preparar tu cotización." required></textarea></label>
+            </div>
+            <div class="quote-form-bottom"><p class="whatsapp-disclosure">Tu solicitud se abrirá en WhatsApp con estos datos listos para revisar y enviar.</p><button class="button whatsapp-submit" type="submit">Preparar cotización <span>↗</span></button></div>
+            <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div class="footer-brand"><a class="brand" href="index.html#inicio" aria-label="Grupo ESPI, inicio"><img src="logo-espi.png" alt="ESPI, Mantenimiento y Conservación de Condominios"></a><p>Mantenimiento, construcción y conservación de inmuebles.</p><span class="footer-location">Atendemos 8 ciudades de México</span></div>
+        <div><h4>EXPLORA</h4><a href="index.html#inicio">Inicio</a><a href="servicios.html">Servicios</a><a href="empresa.html">Sobre Nosotros</a><a href="clientes.html">Clientes</a></div>
+        <div><h4>WHATSAPP</h4><a href="https://wa.me/525530262785" target="_blank" rel="noreferrer">55 3026 2785</a><a href="contacto.html">Enviar una solicitud</a></div>
+        <div><h4>ESPI</h4><a href="aviso-de-privacidad.html">Aviso de privacidad</a></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> GRUPO ESPI | Mantenimiento y Conservación de Condominios S.A. de C.V.</span></div>
+    </div>
+  </footer>
+  <a class="back-to-top" href="#top" aria-label="Volver al inicio de la página" title="Volver al inicio" aria-hidden="true" tabindex="-1"><span aria-hidden="true">↑</span></a>
+</body>
+</html>
