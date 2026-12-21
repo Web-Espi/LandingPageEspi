@@ -1893,6 +1893,20 @@ button {
 @media(max-width:1100px){.footer-main{grid-template-columns:1fr 1fr;gap:30px 24px}.footer-brand{grid-column:span 2}}
 @media(max-width:600px){.footer-main{grid-template-columns:1fr;gap:25px}.footer-brand{grid-column:auto}.footer-main .footer-details{font-size:11px}}
 
+/* Entrada progresiva del contenido de los banners principales */
+.hero-content>*{animation:hero-copy-in .72s cubic-bezier(.2,.72,.25,1) both}
+.hero-content>*:nth-child(1){animation-delay:.08s}
+.hero-content>*:nth-child(2){animation-delay:.2s}
+.hero-content>*:nth-child(3){animation-delay:.32s}
+.hero-content>*:nth-child(4){animation-delay:.44s}
+.hero-content>*:nth-child(5){animation-delay:.56s}
+.hero-content>*:nth-child(6){animation-delay:.68s}
+.hero-caption{animation:hero-copy-in .72s cubic-bezier(.2,.72,.25,1) .62s both}
+.home-hero .hero-content.is-refreshing>*{animation-name:hero-copy-refresh}
+@keyframes hero-copy-in{from{opacity:0;transform:translate3d(0,18px,0);filter:blur(4px)}to{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}}
+@keyframes hero-copy-refresh{from{opacity:0;transform:translate3d(0,13px,0);filter:blur(3px)}to{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}}
+@media(prefers-reduced-motion:reduce){.hero-content>*,.hero-caption{animation:none!important;opacity:1;transform:none;filter:none}.home-hero .hero-content.is-refreshing>*{animation:none!important}}
+
 .process{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#123c6e 0%,#1a52cc 58%,#1746a9 100%)}
 .process::before,.process::after{position:absolute;z-index:-1;content:"";pointer-events:none;border:1px solid rgba(255,255,255,.1);border-radius:50%}
 .process::before{width:520px;height:520px;right:-190px;top:-250px;box-shadow:0 0 0 54px rgba(255,255,255,.025),0 0 0 108px rgba(255,255,255,.02);animation:process-orbit 24s ease-in-out infinite alternate}

@@ -34,6 +34,7 @@ const homeHeroSlides = [...document.querySelectorAll('#home-hero-slides .hero-sl
 if (homeHeroSlides.length > 1 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const slideNumber = document.querySelector('#home-hero-current-number');
   const slideName = document.querySelector('#home-hero-current-name');
+  const heroContent = document.querySelector('.home-hero .hero-content');
   let activeSlide = 0;
   window.setInterval(() => {
     homeHeroSlides[activeSlide].classList.remove('is-active');
@@ -43,6 +44,11 @@ if (homeHeroSlides.length > 1 && !window.matchMedia('(prefers-reduced-motion: re
     homeHeroSlides[activeSlide].removeAttribute('aria-hidden');
     if (slideNumber) slideNumber.textContent = String(activeSlide + 1).padStart(2, '0');
     if (slideName) slideName.textContent = homeHeroSlides[activeSlide].dataset.name;
+    if (heroContent) {
+      heroContent.classList.remove('is-refreshing');
+      void heroContent.offsetWidth;
+      heroContent.classList.add('is-refreshing');
+    }
   }, 5600);
 }
 
