@@ -112,7 +112,7 @@ if (galleryContainer) {
     {
       id: 'mantenimiento',
       name: 'Mantenimiento',
-      description: 'Acciones preventivas y correctivas para conservar instalaciones y mantenerlas en operación, además de asistencia técnica para la industria, el comercio, espacios residenciales y el hogar.',
+      description: 'Asistencia técnica para industria, comercio, espacios residenciales y hogar, además de acciones preventivas y correctivas para conservar las instalaciones en operación.',
       images: ['01.jpg', '02.jpg', '03.jpg', '04.jpg', '05.jpg', '06.jpg', '07.jpg', '08.jpg', '09.jpg', '10.jpg'].map((file) => `assets/servicios/mantenimiento/${file}`),
     },
     {

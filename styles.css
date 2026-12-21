@@ -1602,6 +1602,12 @@ button {
 .service-offer p{font-size:12px;line-height:1.7;color:#718080;margin:0 0 22px}
 .service-offer>a{margin-top:auto;font-size:11px;font-weight:700;color:var(--deep)}
 .service-offer>a span{color:var(--deep);padding-left:8px;font-size:15px}
+.service-offer--maintenance{border-color:#b9d0ff;background:linear-gradient(155deg,#fff 48%,#f1f6ff)}
+.service-offer--maintenance .service-symbol{border-color:#a9c2ff;background:#edf3ff;color:#1a52cc}
+.service-assistance{display:grid;gap:6px;margin:0 0 13px;padding:12px 13px;border-left:3px solid #1a52cc;background:#eaf1ff}
+.service-assistance span{color:#1a52cc;font-size:9px;font-weight:800;letter-spacing:.12em}
+.service-assistance strong{color:#123c6e;font:700 12px/1.45 var(--display)}
+.quote-service-card small b{color:#123c6e;font-weight:700}
 .main-nav>a[aria-current="page"]{color:#168272}
 @media(max-width:700px){.service-intro{max-width:100%;margin-top:14px}.service-offer-grid{grid-template-columns:1fr}.service-offer{min-height:245px;padding:22px}.services-hero .hero-lead{font-size:16px}}
 
@@ -1906,6 +1912,8 @@ button {
 @keyframes hero-copy-in{from{opacity:0;transform:translate3d(0,18px,0);filter:blur(4px)}to{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}}
 @keyframes hero-copy-refresh{from{opacity:0;transform:translate3d(0,13px,0);filter:blur(3px)}to{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}}
 @media(prefers-reduced-motion:reduce){.hero-content>*,.hero-caption{animation:none!important;opacity:1;transform:none;filter:none}.home-hero .hero-content.is-refreshing>*{animation:none!important}}
+.footer .footer-brand .brand{border-radius:14px;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,.16)}
+.footer .footer-brand .brand img{border-radius:11px}
 
 .process{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#123c6e 0%,#1a52cc 58%,#1746a9 100%)}
 .process::before,.process::after{position:absolute;z-index:-1;content:"";pointer-events:none;border:1px solid rgba(255,255,255,.1);border-radius:50%}
