@@ -1870,6 +1870,29 @@ button {
 @media(max-width:700px){.home-hero-current{right:20px;bottom:58px;padding:9px 12px}.client-preview{padding:20px 0}.client-preview-inner{grid-template-columns:1fr auto;gap:15px 12px}.client-preview-heading h2{font-size:14px}.client-preview-link{grid-row:auto;align-self:end;font-size:9px}.client-preview-marquee{grid-column:1/-1;grid-row:2}.client-preview-set{gap:30px;padding-right:30px}.client-preview-set>span{font-size:14px}.client-preview-set .preview-ics{font-size:18px}}
 @media(prefers-reduced-motion:reduce){.home-hero-slides .hero-slide{transition:none;transform:none}.client-preview-track{animation:none;transform:none}.client-preview-set[aria-hidden="true"]{display:none}}
 
+/* Logotipos proporcionados por Grupo ESPI */
+.client-card{background:#fff;overflow:hidden}
+.client-card--dark{background:#050505}
+.client-card--blue{background:#1d4c9b}
+.client-card--teal{background:#0d414a}
+.client-card img.client-logo{display:block;width:min(88%,190px);height:70px;object-fit:contain}
+.client-preview-set>.client-preview-logo{display:flex;flex:0 0 126px;width:126px;height:62px;align-items:center;justify-content:center;overflow:hidden;border:1px solid #e5eaf0;background:#fff}
+.client-preview-logo--dark{background:#050505!important;border-color:#050505!important}
+.client-preview-logo--blue{background:#1d4c9b!important;border-color:#1d4c9b!important}
+.client-preview-logo--teal{background:#0d414a!important;border-color:#0d414a!important}
+.client-preview-logo img{display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:700px){.client-card img.client-logo{width:92%;height:60px}.client-preview-set>.client-preview-logo{flex-basis:112px;width:112px;height:56px}}
+
+/* Datos oficiales y contactos en el pie de página */
+.footer-main{grid-template-columns:1.15fr .75fr 1.55fr 1.3fr .65fr;gap:30px}
+.footer-main .footer-details{width:100%;margin:0;padding-left:15px;color:#d2ddda;font-size:10px;line-height:1.65}
+.footer-main .footer-details li{margin:0 0 7px;padding-left:2px;overflow-wrap:anywhere}
+.footer-main .footer-details strong{color:#fff;font-size:9px;letter-spacing:.025em}
+.footer-main .footer-details a{color:#d2ddda;text-decoration:underline;text-decoration-color:#8fa9a2;text-underline-offset:2px}
+.footer-main .footer-details a:hover{color:var(--lime)}
+@media(max-width:1100px){.footer-main{grid-template-columns:1fr 1fr;gap:30px 24px}.footer-brand{grid-column:span 2}}
+@media(max-width:600px){.footer-main{grid-template-columns:1fr;gap:25px}.footer-brand{grid-column:auto}.footer-main .footer-details{font-size:11px}}
+
 .process{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(115deg,#123c6e 0%,#1a52cc 58%,#1746a9 100%)}
 .process::before,.process::after{position:absolute;z-index:-1;content:"";pointer-events:none;border:1px solid rgba(255,255,255,.1);border-radius:50%}
 .process::before{width:520px;height:520px;right:-190px;top:-250px;box-shadow:0 0 0 54px rgba(255,255,255,.025),0 0 0 108px rgba(255,255,255,.02);animation:process-orbit 24s ease-in-out infinite alternate}
