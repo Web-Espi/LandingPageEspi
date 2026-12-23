@@ -4524,3 +4524,27 @@ button {
         transition: none
     }
 }
+
+/* Fotografía y tratamiento azul en los banners interiores */
+.about-page-hero .hero-image{position:absolute;inset:0;background:url('assets/servicios/mantenimiento/05.jpg') center 45%/cover no-repeat;filter:saturate(.78)}
+.services-hero .hero-image{position:absolute;inset:0;background:url('assets/servicios/construccion/04.jpg') center 48%/cover no-repeat;filter:saturate(.78)}
+.clients-page-hero .hero-image{position:absolute;inset:0;background:url('assets/servicios/limpieza/05.jpg') center 48%/cover no-repeat;filter:saturate(.78)}
+.contact-page-hero .hero-image{background-image:url('assets/servicios/limpieza/01.jpg')}
+.privacy-page-hero .hero-image{position:absolute;inset:0;background:url('assets/servicios/mantenimiento/03.jpg') center 45%/cover no-repeat;filter:saturate(.78)}
+.about-page-hero .hero-shade,.services-hero .hero-shade,.clients-page-hero .hero-shade,.contact-page-hero .hero-shade,.privacy-page-hero .hero-shade{background:linear-gradient(90deg,rgba(10,32,68,.78) 0%,rgba(18,60,110,.72) 34%,rgba(18,60,110,.42) 61%,rgba(10,32,68,.12) 100%);background-size:220% 100%;background-position:0% 50%;animation:interior-hero-flow 6s ease-in-out infinite alternate}
+.privacy-page-hero{height:min(760px,calc(100svh - 82px));min-height:560px}
+@keyframes interior-hero-flow{to{background-position:100% 50%}}
+@media(max-width:700px){.privacy-page-hero{height:auto;min-height:560px}.about-page-hero .hero-shade,.services-hero .hero-shade,.clients-page-hero .hero-shade,.contact-page-hero .hero-shade,.privacy-page-hero .hero-shade{background:linear-gradient(90deg,rgba(10,32,68,.84),rgba(18,60,110,.62)),linear-gradient(0deg,rgba(10,32,68,.16),transparent);background-size:100% 100%,100% 100%;animation:none}}
+@media(prefers-reduced-motion:reduce){.about-page-hero .hero-shade,.services-hero .hero-shade,.clients-page-hero .hero-shade,.contact-page-hero .hero-shade,.privacy-page-hero .hero-shade{animation:none}}
+
+/* El inicio usa la fotografía a todo lo ancho y los mismos tonos azules */
+.home-hero .hero-image{inset:0}
+.home-hero .hero-shade{background:linear-gradient(90deg,rgba(10,32,68,.78) 0%,rgba(18,60,110,.72) 34%,rgba(18,60,110,.42) 61%,rgba(10,32,68,.12) 100%);background-size:220% 100%;background-position:0% 50%;animation:interior-hero-flow 6s ease-in-out infinite alternate}
+.main-nav>a:not(.nav-quote):hover,.main-nav>a:not(.nav-quote):focus-visible{color:#1a52cc}
+.home-hero .text-link:hover,.home-hero .text-link:focus-visible{color:#9bdef7}
+.home-hero .text-link:hover span,.home-hero .text-link:focus-visible span{color:#9bdef7}
+.home-hero .button-lime:hover,.home-hero .button-lime:focus-visible{background:#eaf2ff;color:#123c6e}
+@media(max-width:700px){.home-hero .hero-shade{background:linear-gradient(90deg,rgba(10,32,68,.84),rgba(18,60,110,.62)),linear-gradient(0deg,rgba(10,32,68,.16),transparent);background-size:100% 100%,100% 100%;animation:none}}
+@media(prefers-reduced-motion:reduce){.home-hero .hero-shade{animation:none}}
+.footer-main>div>a:hover,.footer-main>div>a:focus-visible,.footer-bottom a:hover,.footer-bottom a:focus-visible,.footer-main .footer-details a:hover,.footer-main .footer-details a:focus-visible{color:#9bdef7}
+@media(max-width:700px){.home-service-card{height:300px;min-height:300px}.home-service-card>img{width:100%;height:100%;min-height:0;object-fit:cover}.home-service-card>div{min-height:0}.home-hero-current{top:20px;right:20px;bottom:auto}}
