@@ -1,6 +1,20 @@
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('.main-nav');
 
+document.querySelectorAll('a.brand').forEach((brand) => {
+  brand.addEventListener('click', (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    const destination = new URL(brand.href);
+    if (destination.pathname !== window.location.pathname || destination.search !== window.location.search) return;
+    event.preventDefault();
+    if (window.location.hash) window.history.replaceState(null, '', destination.pathname + destination.search);
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+    menuButton?.setAttribute('aria-expanded', 'false');
+    menuButton?.setAttribute('aria-label', 'Abrir menú');
+    navigation?.classList.remove('open');
+  });
+});
+
 if (menuButton && navigation) {
   menuButton.addEventListener('click', () => {
     const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
