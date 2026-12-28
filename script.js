@@ -267,7 +267,7 @@ if (whatsappForm) {
     addField('Ubicación de la instalación', 'ubicacion');
     addField('Tipo de inmueble', 'tipo_instalacion');
     addField('Detalles de la solicitud', 'detalle');
-    const whatsappUrl = `https://wa.me/525530262785?text=${encodeURIComponent(messageLines.join('\n'))}`;
+    const whatsappUrl = `https://wa.me/525531453826?text=${encodeURIComponent(messageLines.join('\n'))}`;
     window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
     if (feedback) feedback.textContent = 'WhatsApp se abrió con tu cotización lista. Revísala y presiona enviar desde la aplicación.';
   });
