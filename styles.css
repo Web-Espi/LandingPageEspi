@@ -4556,3 +4556,15 @@ button {
 .site-header{height:102px}
 .site-header>.brand img{width:94px;height:94px}
 @media(max-width:700px){.site-header{height:104px}.site-header>.brand,.site-header>.brand img{width:94px;height:94px}.site-header .main-nav{top:104px}}
+
+/* Logo del footer centrado en móviles */
+@media(max-width:700px){.footer .footer-brand{display:flex;flex-direction:column;align-items:center;text-align:center}.footer .footer-brand .brand{align-self:center}.footer .footer-brand p{max-width:280px}}
+
+@media(max-width:700px){
+  .site-header .main-nav{display:flex;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-8px);transition:opacity .22s ease,transform .22s ease,visibility 0s linear .22s}
+  .site-header .main-nav.open{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0);transition:opacity .22s ease,transform .22s ease,visibility 0s}
+  .site-header .menu-toggle span{transition:transform .22s ease}
+  .site-header .menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(3.5px) rotate(45deg)}
+  .site-header .menu-toggle[aria-expanded="true"] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+}
+@media(max-width:700px) and (prefers-reduced-motion:reduce){.site-header .main-nav,.site-header .menu-toggle span{transition:none}}
